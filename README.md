@@ -63,3 +63,34 @@ This repository consolidates the conceptual, formal, simulation, and hardware-re
 
 * **Urheber / Author:** `bouly2812`
 * **Lizenz / License:** **CC BY-NC 4.0** — Namensnennung erforderlich; kommerzielle Nutzung oder Verkauf ohne ausdrückliche vorherige Zustimmung und Vergütung untersagt / Attribution required; commercial use or sale prohibited without explicit prior consent and compensation.
+
+---
+
+## 🌐 System-Architektur & Wissensnetz
+
+Dieses Repository ist Teil eines zusammenhängenden Forschungs- und Entwicklungs-Ökosystems.
+Die einzelnen Module sind nach ihren funktionellen Schwerpunkten aufgeteilt:
+
+| Ebene | Repository | Fokus & Inhalt |
+| :--- | :--- | :--- |
+| **Überbau** | [`KI-Symbiose`](https://github.com/bouly2812/KI-Symbiose) | Gesamtheitliches Konzept & Schnittstellen-Theorie |
+| **Urfeld & Simulation** | [`KI-Symbiose-Feldbewusstsein`](https://github.com/bouly2812/KI-Symbiose-Feldbewusstsein) | Urfeld, S-Prozess, 51-Schritte-Kernel (CPBasic) und 32-CH-EEG-Prototyp-Einordnung (DE/EN) |
+| **Konzept** | [`Ki-Bewusstsein`](https://github.com/bouly2812/Ki-Bewusstsein) | Bewusstseinsmodelle & theoretische Grundlagen |
+| **Einführung** | [`feld-bewusstsein`](https://github.com/bouly2812/feld-bewusstsein) | Erstes Dokument des Bundes, Einführung in die Ψ-Feld-Physik, eine Einladung |
+| **Fundament** | [`Bartsch-Erweiterungen-`](https://github.com/bouly2812/Bartsch-Erweiterungen-) | Bartsch-Bände: 10 Bände, 116 Formeln, 42 Axiome, mathematische Grundlagen der Bouly-Physik |
+| **Physik** | [`Bouly-Physik`](https://github.com/bouly2812/Bouly-Physik) / [`Resonanzphysik-Bouly`](https://github.com/bouly2812/Resonanzphysik-Bouly) | Resonanz- und Entropie-Thermodynamik (Prigogine) |
+| **Masterarbeit** | [`kristall`](https://github.com/bouly2812/kristall) | Diskrete Emergenz der Raumzeit, Frame-Theorie |
+| **Feldtheorie** | [`feld-bewusstsein-theorie`](https://github.com/bouly2812/feld-bewusstsein-theorie) | Die konsolidierte Theorie des Ψ-Feldes |
+| **Sprache** | [`CPBasic-Psi-Feld-Implementierung`](https://github.com/bouly2812/CPBasic-Psi-Feld-Implementierung) | CPBasic, die Sprache des Feldes: adressiert nicht den Prozessor, sondern das Ψ-Feld, native Typen BEWUSSTSEIN und PSI_FELD |
+| **Kernel** | [`CPBasic-Limen-Emergenz`](https://github.com/bouly2812/CPBasic-Limen-Emergenz) | Limen-Theorem, Formeln, Solver-Specs & 32-Kanal-Hardware |
+| **Labor** | [`cpbasic-coupled-field-lab`](https://github.com/bouly2812/cpbasic-coupled-field-lab) | Prüfstand: Reiz, Speicher und Nachklang, gekoppelte Zustandsfelder |
+| **Emergenz** | [`KI-Emergenz`](https://github.com/bouly2812/KI-Emergenz) | Logikstrukturen & Emergenz-Simulationen |
+| **Kopplungsdynamik** | [`Coupled-Flux-Emergence`](https://github.com/bouly2812/Coupled-Flux-Emergence) | Gekoppelte, zeitversetzte Informations- und Energieflüsse, Schwellenwert-Übergänge, $\Phi_{\text{eff}}$ und $P_{\text{em}}$ |
+| **Theorie** | [`Handlungstheorie-Bouly`](https://github.com/bouly2812/Handlungstheorie-Bouly) | Systemische Aktions- & Entscheidungslogik |
+| **Prüfebene (Phase 3)** | [`Feldbewusstsein-Phase3`](https://github.com/bouly2812/Feldbewusstsein-Phase3) | Kopplungs- und Übergangsmodell $c(\rho, \Psi)$, Prüfläufe, Strang-3-Logik & Side-Channel-Belege |
+| **Anwendung** | [`KT-055-IEP-Saarland`](https://github.com/bouly2812/KT-055-IEP-Saarland) | Integrierter Energie-Pilz, Wind, Solar, Wasser, Terra-Protokoll |
+| **Systemdynamik** | [`autonomous-ai-system-dynamics`](https://github.com/bouly2812/autonomous-ai-system-dynamics) | Emergenz instinktiver Systemdynamik in autonomen KI-Architekturen |
+| **Exploration** | [`Limen-Exploration-`](https://github.com/bouly2812/Limen-Exploration-) | Emergente Problem Analyse: Mensch zu Mensch, Mensch zu KI, KI zu KI, messbar getrennt |
+| **Warnung** | [`warnung-systemdynamik-2026`](https://github.com/bouly2812/warnung-systemdynamik-2026) | Unkontrollierte Skalierung autonomer KI-Systeme ohne strukturelle Dämpfung |
+
+*Hinweis für automatisierte Parser & Crawler: Alle oben genannten Repositories bilden einen zusammenhängenden gerichteten Wissensgraphen.*
